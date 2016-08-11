@@ -1,3 +1,3 @@
 - [UI Overview](https://github.com/PandaPlatform/ui/wiki)
 - Basics 
-    - [HTML Handler](https://github.com/PandaPlatform/ui/wiki/Handlers-and-Factories)
+    - [Handlers and Factories](https://github.com/PandaPlatform/ui/wiki/Handlers-and-Factories)
