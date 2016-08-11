@@ -57,3 +57,26 @@ $handler->addClass($element, $class = 'new_class');
 $handler->style($element, 'color', 'blue');
 $handler->style($element, 'font-size', '23px');
 ```
+
+One of the most important functionalities (and useful) is select(). This function acts like a jQuery selector function, where we can provide a css selector and return the matched items. This function returns a DOMNodeList object and those objects can be manipulated using the handler itself:
+```
+$handler = new HTMLHandler();
+
+// We want to find the document title and change the class and the value
+$title = $handler->select($element->ownerDocument, $selector = '.web-document .title', $context = null)->item(0);
+
+// Add a new class
+$handler->addClass($title, $class = 'blue');
+
+// Set the title
+$handler->nodeValue($title, 'This is the document title');
+```
+
+HTMLHandler provides a list of HTML-specific functionalities:
+* addClass(DOMElement &$element, $class)
+* removeClass(DOMElement &$element, $class)
+* hasClass(DOMElement $element, $class)
+* style(DOMElement &$element, $name, $val = '')
+* innerHTML(DOMElement &$element, $value = null, $faultTolerant = true, $convertEncoding = true)
+* outerHTML(DOMElement $element)
+* select(DOMDocument $document, $selector, $context = null)
