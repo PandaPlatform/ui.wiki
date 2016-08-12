@@ -1,5 +1,7 @@
 - [UI Overview](https://github.com/PandaPlatform/ui/wiki)
-- Basics
+- Dependencies
     - [Handlers](https://github.com/PandaPlatform/ui/wiki/DOM-Handlers)
     - [Factories](https://github.com/PandaPlatform/ui/wiki/DOM-Factories)
+- Documents
+    - [DOMPrototype](https://github.com/PandaPlatform/ui/wiki/DOMPrototype)
 - Examples
