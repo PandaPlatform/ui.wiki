@@ -3,5 +3,6 @@
     - [Handlers](https://github.com/PandaPlatform/ui/wiki/DOM-Handlers)
     - [Factories](https://github.com/PandaPlatform/ui/wiki/DOM-Factories)
 - Documents
+    - [Extending DOM] (https://github.com/PandaPlatform/ui/wiki/Extending-DOM)
     - [DOMPrototype](https://github.com/PandaPlatform/ui/wiki/DOMPrototype)
 - Examples
