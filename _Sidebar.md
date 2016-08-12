@@ -1,4 +1,5 @@
 - [UI Overview](https://github.com/PandaPlatform/ui/wiki)
 - Basics
-    - [Handlers and Factories](https://github.com/PandaPlatform/ui/wiki/Handlers-and-Factories)
+    - [Handlers](https://github.com/PandaPlatform/ui/wiki/DOM-Handlers)
+    - [Factories](https://github.com/PandaPlatform/ui/wiki/DOM-Factories)
 - Examples
