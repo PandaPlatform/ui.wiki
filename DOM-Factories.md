@@ -25,7 +25,13 @@ $document->create($name = 'div', $value = 'value');
 ```
 
 ## HTML Factory
-Extending DOM Factory, we have created HTML Factory for HTML-specific functionality and building. The HTML Factory provides an interface for building html elements which would need more than 2 or 3 lines to be built. This factory is being used the same way as the previous factory, in HTMLDocument object.
+Extending DOM Factory, we have created HTML Factory for HTML-specific functionality and building. The HTML Factory provides an interface for building html elements which would need more than 2 or 3 lines to be built. This factory is being used the same way as the previous factory, in HTMLDocument object. Supported functionality:
+
+* buildElement($name = '', $value = '', $id = '', $class = '');
+* buildWeblink($href = '', $target = '_self', $content = '', $id = '', $class = '');
+* buildMeta($name = '', $content = '', $httpEquiv = '', $charset = '');
+* buildLink($rel, $href);
+* buildScript($src, $async = false);
 
 ```
 // Create a handler instance
