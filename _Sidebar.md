@@ -6,4 +6,5 @@
     - [Extending DOM] (https://github.com/PandaPlatform/ui/wiki/Extending-DOM)
     - [DOMPrototype](https://github.com/PandaPlatform/ui/wiki/DOMPrototype)
     - [DOMItem](https://github.com/PandaPlatform/ui/wiki/DOMItem)
+- HTML
 - Examples
