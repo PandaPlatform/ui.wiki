@@ -26,4 +26,4 @@ $item->attr('title', 'item_title');
 $document->append($item);
 ```
 
-`NOTE`: Regarding the previous code, we have to say that when the item is being created, it's being appended to the document so that it's editable.
+`NOTE`: Regarding the previous code, every DOMItem that is being created is being appended to the given document so that we can edit it.
