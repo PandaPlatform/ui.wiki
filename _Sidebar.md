@@ -8,4 +8,6 @@
     - [DOMItem](https://github.com/PandaPlatform/ui/wiki/DOMItem)
 - HTML
     - [Basics](https://github.com/PandaPlatform/ui/wiki/HTML-Basics)
+- Forms
+    - [FormElement](https://github.com/PandaPlatform/ui/wiki/FormElement)
 - Examples
