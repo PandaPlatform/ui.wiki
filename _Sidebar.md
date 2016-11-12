@@ -10,4 +10,5 @@
     - [Basics](https://github.com/PandaPlatform/ui/wiki/HTML-Basics)
 - Forms
     - [FormElement](https://github.com/PandaPlatform/ui/wiki/FormElement)
+    - [FormInput](https://github.com/PandaPlatform/ui/wiki/FormInput)
 - Examples
